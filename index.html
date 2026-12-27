@@ -72,7 +72,7 @@ input[type=date]{color-scheme:dark}
 <main>
 <!-- HERO -->
 <section class="hero-bg relative flex min-h-[100svh] items-center overflow-hidden pt-24">
-  <img src="assets/img/hero-portrait.jpg" alt="DJ Arta mixing on a controller in a warmly lit room" width="700" height="803" fetchpriority="high" class="hero-img absolute inset-y-0 right-0 h-full w-full object-cover object-center opacity-35 md:w-[52%] md:max-w-[820px] md:opacity-100">
+  <img src="assets/img/hero-portrait.jpg" alt="DJ Arta in headphones and sunglasses at the decks" width="840" height="991" fetchpriority="high" class="hero-img absolute inset-y-0 right-0 h-full w-full object-cover object-center opacity-35 md:w-[52%] md:max-w-[820px] md:opacity-100">
   <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-ink/40 md:from-ink/40 md:to-transparent"></div>
   <div class="relative mx-auto w-full max-w-6xl px-5">
     <p class="mb-5 text-sm text-mist">House, deep house and progressive house · Kuala Lumpur &amp; Klang Valley</p>
@@ -94,13 +94,13 @@ input[type=date]{color-scheme:dark}
       <img src="assets/img/about-portrait.jpg" alt="DJ Arta in a tie-dye shirt and sunglasses, playing a set" width="770" height="960" loading="lazy" class="aspect-[4/5] w-full rounded-2xl object-cover object-top">
     </figure>
     <div class="space-y-5 text-lg leading-relaxed text-mist md:col-span-3">
-      <h2 class="font-display text-4xl font-bold tracking-tight text-white md:text-5xl">Built on a decade of Klang Valley dance floors.</h2>
+      <h2 class="font-display text-4xl font-bold tracking-tight text-white md:text-5xl">Shaped by Klang Valley dance floors.</h2>
       <p>I’m Arta, a Kuala Lumpur DJ who plays house, deep house and progressive house, from rooftop sundowners in Bangsar to late sets in Bukit Bintang clubs and private villas in Damansara.</p>
       <p>My craft is reading the room. I watch how people move, what makes them linger at the bar and when they’re ready for the lift, then adjust energy track by track so the night feels effortless.</p>
       <p>Every booking comes with clean transitions, polished sound and a set built around your guests rather than a generic playlist.</p>
       <dl class="grid grid-cols-3 gap-4 pt-4 text-white">
-        <div class="rounded-xl border border-white/10 bg-coal p-4"><dt class="text-sm text-mist">Experience</dt><dd class="font-display text-2xl font-bold">10+ years</dd></div>
-        <div class="rounded-xl border border-white/10 bg-coal p-4"><dt class="text-sm text-mist">Events played</dt><dd class="font-display text-2xl font-bold">600+</dd></div>
+        <div class="rounded-xl border border-white/10 bg-coal p-4"><dt class="text-sm text-mist">Experience</dt><dd class="font-display text-2xl font-bold">2+ years</dd></div>
+        <div class="rounded-xl border border-white/10 bg-coal p-4"><dt class="text-sm text-mist">Events played</dt><dd class="font-display text-2xl font-bold">20+</dd></div>
         <div class="rounded-xl border border-white/10 bg-coal p-4"><dt class="text-sm text-mist">Home base</dt><dd class="font-display text-2xl font-bold">KL</dd></div>
       </dl>
     </div>
@@ -154,9 +154,9 @@ input[type=date]{color-scheme:dark}
 <!-- PORTFOLIO -->
 <section id="portfolio" class="mx-auto max-w-6xl scroll-mt-20 px-5 py-24">
   <h2 class="font-display text-4xl font-bold tracking-tight md:text-5xl">Hear the sound before you book it</h2>
-  <p class="mt-4 max-w-xl text-mist">Press play to hear two example sets. More mixes live on SoundCloud and Mixcloud.</p>
+  <p class="mt-4 max-w-xl text-mist">Press play to hear two example sets. More mixes live on SoundCloud.</p>
   <div class="mt-12 grid gap-6 lg:grid-cols-5">
-    <div class="rounded-2xl border border-white/10 bg-coal p-6 lg:col-span-3">
+    <div class="min-w-0 rounded-2xl border border-white/10 bg-coal p-6 lg:col-span-3">
       <div class="flex items-center gap-5">
         <button id="playBtn" class="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-volt text-ink transition hover:bg-white" aria-label="Play">
           <svg id="icoPlay" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
@@ -175,28 +175,34 @@ input[type=date]{color-scheme:dark}
       <audio id="aud" preload="metadata" src="assets/audio/example-groove-house-set.mp4"></audio>
       
     </div>
-    <div class="space-y-6 lg:col-span-2">
+    <div class="min-w-0 space-y-6 lg:col-span-2">
       <div class="rounded-2xl border border-dashed border-white/20 bg-navy/40 p-6">
         <h3 class="font-display text-lg font-bold">SoundCloud embed</h3>
         <div class="mt-4 flex h-32 items-center justify-center rounded-xl bg-ink text-sm text-mist">Paste your SoundCloud iframe here</div>
         <a href="https://soundcloud.com/" class="mt-4 inline-block text-sm text-volt hover:underline" target="_blank" rel="noopener">Open SoundCloud profile</a>
-      </div>
-      <div class="rounded-2xl border border-dashed border-white/20 bg-navy/40 p-6">
-        <h3 class="font-display text-lg font-bold">Mixcloud embed</h3>
-        <div class="mt-4 flex h-32 items-center justify-center rounded-xl bg-ink text-sm text-mist">Paste your Mixcloud iframe here</div>
-        <a href="https://www.mixcloud.com/" class="mt-4 inline-block text-sm text-volt hover:underline" target="_blank" rel="noopener">Open Mixcloud profile</a>
       </div>
     </div>
   </div>
 
   <div class="mt-20">
     <h3 class="font-display text-2xl font-bold tracking-tight md:text-3xl">Behind the decks</h3>
-    <div class="mt-8 grid grid-cols-2 gap-3 md:gap-4">
-      <button type="button" class="gal col-span-2 overflow-hidden rounded-xl" aria-label="Enlarge photo: DJ Arta at the decks in daylight"><img src="assets/img/gallery-headphones.jpg" alt="DJ Arta in headphones and sunglasses at the decks, with shelves and studio monitors behind" width="1320" height="826" loading="lazy" class="aspect-[16/9] w-full object-cover object-[50%_35%] transition-transform duration-500 hover:scale-105"></button>
-      <button type="button" class="gal overflow-hidden rounded-xl" aria-label="Enlarge photo: DJ Arta playing an evening set"><img src="assets/img/gallery-evening-set.jpg" alt="DJ Arta playing an evening set with warm lamp light" width="1400" height="803" loading="lazy" class="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-105"></button>
-      <button type="button" class="gal overflow-hidden rounded-xl" aria-label="Enlarge photo: close-up of hands on the controller"><img src="assets/img/gallery-hands-closeup.jpg" alt="Close-up of hands working the mixer and pads" width="1265" height="820" loading="lazy" class="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-105"></button>
-      <button type="button" class="gal overflow-hidden rounded-xl" aria-label="Enlarge photo: DJ Arta playing a daytime session"><img src="assets/img/gallery-daytime-session.jpg" alt="DJ Arta playing a daytime session at a tiled table" width="1400" height="1030" loading="lazy" class="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-105"></button>
-      <button type="button" class="gal overflow-hidden rounded-xl" aria-label="Enlarge photo: hands on the controller in daylight"><img src="assets/img/gallery-daytime-hands.jpg" alt="Hands on the controller beside a laptop and studio monitor" width="1400" height="919" loading="lazy" class="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-105"></button>
+    <div class="mt-8 columns-2 gap-3 md:columns-3 md:gap-4">
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Photo of DJ Arta at the decks"><img src="assets/img/gallery-headphones.jpg" alt="DJ Arta in headphones and sunglasses at the decks" width="1320" height="826" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Photo of the DJ table in a smoky hall"><img src="assets/img/floor-smoke.jpg" alt="DJ controller, laptop and headphones on a table facing a smoky banquet hall full of guests" width="900" height="1125" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <div class="mb-3 break-inside-avoid overflow-hidden rounded-xl bg-coal md:mb-4"><video controls playsinline preload="none" poster="assets/img/poster-crowd-lights.jpg" src="assets/video/clip-crowd-lights.mp4" aria-label="Clip from behind the decks: a crowd under purple and blue lights" width="360" height="640" class="block w-full"></video></div>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Photo of a stage set in blue light"><img src="assets/img/stage-blue.jpg" alt="DJ Arta playing on stage in a hall lit with blue light, facing the crowd" width="774" height="774" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Photo of an evening set"><img src="assets/img/gallery-evening-set.jpg" alt="DJ Arta playing an evening set with warm lamp light" width="1400" height="803" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Photo of a loft session"><img src="assets/img/loft-session.jpg" alt="DJ Arta in headphones mixing at a blue table in a loft space" width="1000" height="1250" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Photo of a sports hall setup"><img src="assets/img/hall-balloons.jpg" alt="DJ controller and laptop set up beside a projector in a sports hall with pink balloons on the floor" width="1100" height="762" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Close-up photo of DJ Arta mixing"><img src="assets/img/closeup-focus.jpg" alt="Close-up of DJ Arta in headphones working the knobs on the controller" width="960" height="1200" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <div class="mb-3 break-inside-avoid overflow-hidden rounded-xl bg-coal md:mb-4"><video controls playsinline preload="none" poster="assets/img/poster-crowd-floor.jpg" src="assets/video/clip-crowd-floor.mp4" aria-label="Clip from behind the decks: the crowd dancing with gold lights overhead" width="360" height="640" class="block w-full"></video></div>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Close-up photo of hands on the mixer"><img src="assets/img/gallery-hands-closeup.jpg" alt="Close-up of hands working the mixer and pads" width="1265" height="820" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Photo of a set in violet light"><img src="assets/img/crowd-violet.jpg" alt="DJ Arta from behind with one hand raised, facing a crowd in violet light" width="828" height="1035" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Portrait photo of DJ Arta"><img src="assets/img/portrait-night.jpg" alt="Portrait of DJ Arta in a bucket hat and mirrored sunglasses at night" width="900" height="1125" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Photo of a banquet hall setup"><img src="assets/img/table-banquet.jpg" alt="Laptop, headphones and controller on a table in a banquet hall with guests dining" width="900" height="1125" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Photo of a daytime session"><img src="assets/img/gallery-daytime-session.jpg" alt="DJ Arta playing a daytime session at a tiled table" width="1400" height="1030" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Photo of a hand on the controller"><img src="assets/img/hands-pink.jpg" alt="A hand on the controller under pink and blue light, with the laptop beside it" width="982" height="1228" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal mb-3 block w-full break-inside-avoid overflow-hidden rounded-xl md:mb-4" aria-label="Enlarge: Photo of hands on the controller in daylight"><img src="assets/img/gallery-daytime-hands.jpg" alt="Hands on the controller beside a laptop and studio monitor" width="1400" height="919" loading="lazy" class="w-full transition-transform duration-500 hover:scale-105"></button>
     </div>
   </div>
 </section>
@@ -322,7 +328,6 @@ input[type=date]{color-scheme:dark}
     <ul class="flex gap-5 text-sm text-mist">
       <li><a class="hover:text-volt" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
       <li><a class="hover:text-volt" href="https://soundcloud.com/" target="_blank" rel="noopener">SoundCloud</a></li>
-      <li><a class="hover:text-volt" href="https://www.mixcloud.com/" target="_blank" rel="noopener">Mixcloud</a></li>
       <li><a class="hover:text-volt" href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
     </ul>
   </div>
@@ -385,7 +390,7 @@ input[type=date]{color-scheme:dark}
       var li=document.createElement('li'),b=document.createElement('button');
       b.type='button';
       b.className='track flex w-full items-center justify-between gap-3 rounded-xl border border-transparent px-4 py-3 text-left transition hover:bg-coal2'+(i===cur?' active':'');
-      var left=document.createElement('span'),a=document.createElement('span'),c=document.createElement('span'),r=document.createElement('span');
+      var left=document.createElement('span');left.className='min-w-0';var left0=null,a=document.createElement('span'),c=document.createElement('span'),r=document.createElement('span');
       a.className='block font-semibold';a.textContent=tr.t;
       c.className='block text-xs text-mist';c.textContent=tr.m;
       r.className='text-xs text-mist';r.textContent=tr.d;
