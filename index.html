@@ -427,6 +427,20 @@ input[type=date]{color-scheme:dark}
   seek.addEventListener('change',function(){dragging=false;});
   renderList();
 
+  // Autoplay the first track on arrival. Browsers block sound until the visitor interacts,
+  // so if the first attempt is refused, start on the first click, tap or key press.
+  (function(){
+    var done=false,evs=['keydown','mousedown','pointerup','touchend','click'];
+    function cleanup(){evs.forEach(function(e){document.removeEventListener(e,go,true);});}
+    function go(ev){
+      if(done)return;
+      if(ev&&ev.target&&ev.target.closest&&ev.target.closest('#playBtn,#tracklist,#seek')){done=true;cleanup();return;}
+      aud.play().then(function(){done=true;cleanup();}).catch(function(){});
+    }
+    evs.forEach(function(e){document.addEventListener(e,go,true);});
+    aud.play().then(function(){done=true;cleanup();}).catch(function(){});
+  })();
+
   // Package buttons preselect event type hint
   document.querySelectorAll('.pkg').forEach(function(a){
     a.addEventListener('click',function(){
