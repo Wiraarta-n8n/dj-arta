@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DJ Arta | House & Progressive DJ in Kuala Lumpur</title>
+<meta name="description" content="DJ Arta: professional house, deep house and progressive house DJ for private events, venues and exclusive gatherings across Kuala Lumpur and the Klang Valley.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{ink:'#0a0a0b',coal:'#151618',coal2:'#1d1f23',navy:'#0c1e45',navy2:'#13306b',volt:'#3de0ff',mist:'#a8adb8'},fontFamily:{display:['"Bricolage Grotesque"','system-ui','sans-serif'],sans:['"DM Sans"','system-ui','sans-serif']}}}}
+</script>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:#0a0a0b;color:#fff;font-family:"DM Sans",system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(10,10,11,.9);z-index:60}
+:focus-visible{outline:2px solid #3de0ff;outline-offset:3px;border-radius:6px}
+.hero-bg{background:radial-gradient(60% 50% at 80% 10%,rgba(19,48,107,.75),transparent 70%),radial-gradient(40% 40% at 10% 90%,rgba(61,224,255,.10),transparent 70%),#0a0a0b}
+.hero-img{-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 38%);mask-image:linear-gradient(to right,transparent 0%,#000 38%)}
+@media (max-width:767px){.hero-img{-webkit-mask-image:none;mask-image:none}}
+dialog::backdrop{background:rgba(0,0,0,.85)}
+.bar{transform-origin:bottom;animation:eq 1.6s ease-in-out infinite alternate;background:linear-gradient(to top,#13306b,#3de0ff)}
+@keyframes eq{from{transform:scaleY(.12)}to{transform:scaleY(1)}}
+.paused .bar{animation-play-state:paused}
+.acc{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.acc[data-open="true"]{grid-template-rows:1fr}
+.acc>div{overflow:hidden}
+.field{background:#151618;border:1px solid #2a2d33;border-radius:10px;padding:.8rem 1rem;width:100%;color:#fff;transition:border-color .2s,box-shadow .2s}
+.field:focus{outline:none;border-color:#3de0ff;box-shadow:0 0 0 3px rgba(61,224,255,.15)}
+.field.invalid{border-color:#ff6b7a;box-shadow:0 0 0 3px rgba(255,107,122,.12)}
+.field.valid{border-color:#2fd6a0}
+.err{color:#ff8f9b;font-size:.8rem;margin-top:.35rem;display:none}
+.field.invalid+.err{display:block}
+select.field option{background:#151618}
+input[type=date]{color-scheme:dark}
+.track.active{background:#1d1f23;border-color:#3de0ff55}
+@media (prefers-reduced-motion:reduce){.bar{animation:none;transform:scaleY(.5)}*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header id="top" class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/80 backdrop-blur-md" style="top:env(safe-area-inset-top,0px)">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3" aria-label="Main">
+    <a href="#top" class="font-display text-xl font-extrabold tracking-tight">DJ Arta<span class="text-volt">.</span></a>
+    <ul class="hidden items-center gap-8 text-sm text-mist md:flex">
+      <li><a class="hover:text-white" href="#about">About</a></li>
+      <li><a class="hover:text-white" href="#packages">Packages</a></li>
+      <li><a class="hover:text-white" href="#portfolio">Portfolio</a></li>
+      <li><a class="hover:text-white" href="#faq">FAQ</a></li>
+      <li><a class="hover:text-white" href="#contact">Contact</a></li>
+    </ul>
+    <div class="flex items-center gap-3">
+      <a href="#contact" class="rounded-full bg-volt px-5 py-2 text-sm font-semibold text-ink transition hover:bg-white">Book now</a>
+      <button id="menuBtn" class="rounded-lg p-2 md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div id="mobileMenu" class="hidden border-t border-white/10 bg-ink md:hidden">
+    <ul class="flex flex-col px-5 py-3 text-mist">
+      <li><a class="block py-3 hover:text-white" href="#about">About</a></li>
+      <li><a class="block py-3 hover:text-white" href="#packages">Packages</a></li>
+      <li><a class="block py-3 hover:text-white" href="#portfolio">Portfolio</a></li>
+      <li><a class="block py-3 hover:text-white" href="#faq">FAQ</a></li>
+      <li><a class="block py-3 hover:text-white" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero-bg relative flex min-h-[100svh] items-center overflow-hidden pt-24">
+  <img src="assets/img/hero-portrait.jpg" alt="DJ Arta mixing on a controller in a warmly lit room" width="700" height="803" fetchpriority="high" class="hero-img absolute inset-y-0 right-0 h-full w-full object-cover object-center opacity-35 md:w-[52%] md:max-w-[820px] md:opacity-100">
+  <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-ink/40 md:from-ink/40 md:to-transparent"></div>
+  <div class="relative mx-auto w-full max-w-6xl px-5">
+    <p class="mb-5 text-sm text-mist">House, deep house and progressive house · Kuala Lumpur &amp; Klang Valley</p>
+    <h1 class="font-display text-5xl font-extrabold leading-[1.02] tracking-tight sm:text-7xl xl:text-8xl">The room moves<br>before anyone<br>decides to dance.</h1>
+    <p class="mt-7 max-w-xl text-lg text-mist">Long, patient builds and warm low-end, shaped live around your guests. Immersive electronic sets for private evenings, nightlife venues and invitation-only gatherings.</p>
+    <div class="mt-9 flex flex-wrap gap-4">
+      <a href="#packages" class="rounded-full bg-volt px-7 py-3.5 font-semibold text-ink transition hover:bg-white">View packages</a>
+      <a href="#portfolio" class="rounded-full border border-white/25 bg-ink/40 px-7 py-3.5 font-semibold backdrop-blur-sm transition hover:border-volt hover:text-volt">Listen to mixes</a>
+    </div>
+  </div>
+  <div id="eq" aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-0 flex h-28 items-end gap-[3px] px-2 opacity-40 sm:h-44"></div>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-ink to-transparent"></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="mx-auto max-w-6xl scroll-mt-20 px-5 py-24">
+  <div class="grid gap-12 md:grid-cols-5 md:items-center">
+    <figure class="md:col-span-2">
+      <img src="assets/img/about-portrait.jpg" alt="DJ Arta in a tie-dye shirt and sunglasses, playing a set" width="770" height="960" loading="lazy" class="aspect-[4/5] w-full rounded-2xl object-cover object-top">
+    </figure>
+    <div class="space-y-5 text-lg leading-relaxed text-mist md:col-span-3">
+      <h2 class="font-display text-4xl font-bold tracking-tight text-white md:text-5xl">Built on a decade of Klang Valley dance floors.</h2>
+      <p>I’m Arta, a Kuala Lumpur DJ who plays house, deep house and progressive house, from rooftop sundowners in Bangsar to late sets in Bukit Bintang clubs and private villas in Damansara.</p>
+      <p>My craft is reading the room. I watch how people move, what makes them linger at the bar and when they’re ready for the lift, then adjust energy track by track so the night feels effortless.</p>
+      <p>Every booking comes with clean transitions, polished sound and a set built around your guests rather than a generic playlist.</p>
+      <dl class="grid grid-cols-3 gap-4 pt-4 text-white">
+        <div class="rounded-xl border border-white/10 bg-coal p-4"><dt class="text-sm text-mist">Experience</dt><dd class="font-display text-2xl font-bold">10+ years</dd></div>
+        <div class="rounded-xl border border-white/10 bg-coal p-4"><dt class="text-sm text-mist">Events played</dt><dd class="font-display text-2xl font-bold">600+</dd></div>
+        <div class="rounded-xl border border-white/10 bg-coal p-4"><dt class="text-sm text-mist">Home base</dt><dd class="font-display text-2xl font-bold">KL</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages" class="scroll-mt-20 bg-coal/50 py-24">
+  <div class="mx-auto max-w-6xl px-5">
+    <h2 class="font-display text-4xl font-bold tracking-tight md:text-5xl">Packages for every kind of night</h2>
+    <p class="mt-4 max-w-xl text-mist">Two ready-made sessions with starting rates in Malaysian ringgit. For anything bigger, message me and we’ll agree a price that fits your event.</p>
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="flex flex-col rounded-2xl border border-white/10 bg-coal p-6">
+        <h3 class="font-display text-xl font-bold">Intimate Session</h3>
+        <p class="mt-1 text-sm text-mist">Birthdays, prom nights, small parties</p>
+        <p class="mt-6 font-display text-4xl font-extrabold"><span class="mr-1.5 text-base font-medium text-mist">from</span>RM200</p>
+        <ul class="mt-6 flex-1 space-y-3 text-sm text-mist">
+          <li><b class="text-white">Duration:</b> Minimum 1 hour</li>
+          <li><b class="text-white">Gear:</b> DJ controller, laptop, your speakers</li>
+          <li><b class="text-white">Scope:</b> Up to 50 guests, curated background-to-groove set</li>
+        </ul>
+        <a href="#contact" data-pkg="Intimate Session" class="pkg mt-8 rounded-full border border-white/25 py-3 text-center font-semibold transition hover:border-volt hover:text-volt">Choose this</a>
+      </article>
+      <article class="flex flex-col rounded-2xl border border-white/10 bg-coal p-6">
+        <h3 class="font-display text-xl font-bold">Private Party</h3>
+        <p class="mt-1 text-sm text-mist">Birthdays, villa and rooftop parties</p>
+        <p class="mt-6 font-display text-4xl font-extrabold"><span class="mr-1.5 text-base font-medium text-mist">from</span>RM500</p>
+        <ul class="mt-6 flex-1 space-y-3 text-sm text-mist">
+          <li><b class="text-white">Duration:</b> Minimum 3 hours</li>
+          <li><b class="text-white">Gear:</b> Controller, laptop, 2 active speakers. Lighting not included</li>
+          <li><b class="text-white">Scope:</b> Up to 200 guests, full energy arc, MC mic</li>
+        </ul>
+        <a href="#contact" data-pkg="Private Party" class="pkg mt-8 rounded-full border border-white/25 py-3 text-center font-semibold transition hover:border-volt hover:text-volt">Choose this</a>
+      </article>
+      <article class="flex flex-col rounded-2xl border border-volt/60 bg-gradient-to-b from-navy to-coal p-6 shadow-[0_0_40px_-10px_rgba(61,224,255,.35)] sm:col-span-2 lg:col-span-1">
+        <h3 class="font-display text-xl font-bold">Venues and big events</h3>
+        <p class="mt-1 text-sm text-mist">Bars, lounges, weddings, clubs, festivals</p>
+        <p class="mt-6 font-display text-3xl font-extrabold">DM for pricing</p>
+        <ul class="mt-6 flex-1 space-y-3 text-sm text-mist">
+          <li><b class="text-white">Duration:</b> Set to fit your event</li>
+          <li><b class="text-white">Gear:</b> Your venue rider or my own setup, with full PA and sound engineer on request</li>
+          <li><b class="text-white">Scope:</b> Set length, guest count, promo content and extras agreed together</li>
+        </ul>
+        <a href="https://wa.me/60146281180?text=Hi%20Arta%2C%20I%27d%20like%20to%20discuss%20pricing%20for%20an%20event." target="_blank" rel="noopener" class="mt-8 rounded-full bg-volt py-3 text-center font-semibold text-ink transition hover:bg-white">DM on WhatsApp</a>
+        <a href="#contact" data-pkg="Venue or large event" class="pkg mt-3 text-center text-sm text-mist hover:text-volt">or send an inquiry</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="mx-auto max-w-6xl scroll-mt-20 px-5 py-24">
+  <h2 class="font-display text-4xl font-bold tracking-tight md:text-5xl">Hear the sound before you book it</h2>
+  <p class="mt-4 max-w-xl text-mist">Press play to hear two example sets. More mixes live on SoundCloud and Mixcloud.</p>
+  <div class="mt-12 grid gap-6 lg:grid-cols-5">
+    <div class="rounded-2xl border border-white/10 bg-coal p-6 lg:col-span-3">
+      <div class="flex items-center gap-5">
+        <button id="playBtn" class="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-volt text-ink transition hover:bg-white" aria-label="Play">
+          <svg id="icoPlay" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          <svg id="icoPause" class="hidden" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+        </button>
+        <div class="min-w-0 flex-1">
+          <p id="nowTitle" class="truncate font-display text-xl font-bold">Example groove house set</p>
+          <p id="nowMeta" class="text-sm text-mist">Groove house · 17 min</p>
+        </div>
+      </div>
+      <div class="mt-6">
+        <input id="seek" type="range" min="0" max="100" value="0" class="w-full accent-[#3de0ff]" aria-label="Seek">
+        <div class="mt-1 flex justify-between text-xs text-mist"><span id="tCur">0:00</span><span id="tDur">17:44</span></div>
+      </div>
+      <ul id="tracklist" class="mt-6 space-y-2"></ul>
+      <audio id="aud" preload="metadata" src="assets/audio/example-groove-house-set.mp4"></audio>
+      
+    </div>
+    <div class="space-y-6 lg:col-span-2">
+      <div class="rounded-2xl border border-dashed border-white/20 bg-navy/40 p-6">
+        <h3 class="font-display text-lg font-bold">SoundCloud embed</h3>
+        <div class="mt-4 flex h-32 items-center justify-center rounded-xl bg-ink text-sm text-mist">Paste your SoundCloud iframe here</div>
+        <a href="https://soundcloud.com/" class="mt-4 inline-block text-sm text-volt hover:underline" target="_blank" rel="noopener">Open SoundCloud profile</a>
+      </div>
+      <div class="rounded-2xl border border-dashed border-white/20 bg-navy/40 p-6">
+        <h3 class="font-display text-lg font-bold">Mixcloud embed</h3>
+        <div class="mt-4 flex h-32 items-center justify-center rounded-xl bg-ink text-sm text-mist">Paste your Mixcloud iframe here</div>
+        <a href="https://www.mixcloud.com/" class="mt-4 inline-block text-sm text-volt hover:underline" target="_blank" rel="noopener">Open Mixcloud profile</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-20">
+    <h3 class="font-display text-2xl font-bold tracking-tight md:text-3xl">Behind the decks</h3>
+    <div class="mt-8 grid grid-cols-2 gap-3 md:gap-4">
+      <button type="button" class="gal col-span-2 overflow-hidden rounded-xl" aria-label="Enlarge photo: DJ Arta at the decks in daylight"><img src="assets/img/gallery-headphones.jpg" alt="DJ Arta in headphones and sunglasses at the decks, with shelves and studio monitors behind" width="1320" height="826" loading="lazy" class="aspect-[16/9] w-full object-cover object-[50%_35%] transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal overflow-hidden rounded-xl" aria-label="Enlarge photo: DJ Arta playing an evening set"><img src="assets/img/gallery-evening-set.jpg" alt="DJ Arta playing an evening set with warm lamp light" width="1400" height="803" loading="lazy" class="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal overflow-hidden rounded-xl" aria-label="Enlarge photo: close-up of hands on the controller"><img src="assets/img/gallery-hands-closeup.jpg" alt="Close-up of hands working the mixer and pads" width="1265" height="820" loading="lazy" class="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal overflow-hidden rounded-xl" aria-label="Enlarge photo: DJ Arta playing a daytime session"><img src="assets/img/gallery-daytime-session.jpg" alt="DJ Arta playing a daytime session at a tiled table" width="1400" height="1030" loading="lazy" class="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-105"></button>
+      <button type="button" class="gal overflow-hidden rounded-xl" aria-label="Enlarge photo: hands on the controller in daylight"><img src="assets/img/gallery-daytime-hands.jpg" alt="Hands on the controller beside a laptop and studio monitor" width="1400" height="919" loading="lazy" class="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-105"></button>
+    </div>
+  </div>
+</section>
+
+<dialog id="lb" class="m-auto max-h-[92vh] max-w-[94vw] overflow-hidden rounded-2xl border border-white/10 bg-ink p-0 text-white">
+  <form method="dialog"><button class="absolute right-3 top-3 rounded-full bg-ink/80 px-4 py-1.5 text-sm font-semibold backdrop-blur" aria-label="Close photo">Close</button></form>
+  <img id="lbImg" alt="" class="block max-h-[92vh] max-w-[94vw] object-contain">
+</dialog>
+
+<!-- HOW TO BOOK -->
+<section id="how" class="scroll-mt-20 bg-coal/50 py-24">
+  <div class="mx-auto max-w-6xl px-5">
+    <h2 class="font-display text-4xl font-bold tracking-tight md:text-5xl">How booking works</h2>
+    <ol class="relative mt-14 grid gap-10 md:grid-cols-3 md:gap-6">
+      <li class="relative">
+        <span class="flex h-14 w-14 items-center justify-center rounded-full bg-navy2 font-display text-xl font-bold text-volt ring-4 ring-ink">1</span>
+        <h3 class="mt-5 font-display text-xl font-bold">Submit an inquiry</h3>
+        <p class="mt-2 text-mist">Share your date, venue and budget through the form below. I reply within 24 hours.</p>
+      </li>
+      <li class="relative">
+        <span class="flex h-14 w-14 items-center justify-center rounded-full bg-navy2 font-display text-xl font-bold text-volt ring-4 ring-ink">2</span>
+        <h3 class="mt-5 font-display text-xl font-bold">Consultation and custom quote</h3>
+        <p class="mt-2 text-mist">We talk through your crowd, music taste and sound needs, then you receive a clear written quote.</p>
+      </li>
+      <li class="relative">
+        <span class="flex h-14 w-14 items-center justify-center rounded-full bg-navy2 font-display text-xl font-bold text-volt ring-4 ring-ink">3</span>
+        <h3 class="mt-5 font-display text-xl font-bold">Pay deposit and lock your date</h3>
+        <p class="mt-2 text-mist">A 30% deposit secures your date. The balance is due on the day of the event.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="mx-auto max-w-3xl scroll-mt-20 px-5 py-24">
+  <h2 class="font-display text-4xl font-bold tracking-tight md:text-5xl">Questions clients ask</h2>
+  <div id="faqList" class="mt-10 divide-y divide-white/10 rounded-2xl border border-white/10 bg-coal">
+    <div>
+      <h3><button class="faq-btn flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-semibold" aria-expanded="false"><span>What equipment do you need at the venue?</span><span class="ico text-xl text-volt transition-transform">+</span></button></h3>
+      <div class="acc" data-open="false"><div><p class="px-6 pb-5 text-mist">I bring my own controller and laptop. For venues, I can follow your technical rider (CDJ-3000 and DJM mixer or equivalent) and ask for a booth with a power outlet, monitor speaker and a table at least 1.2m wide. For larger events I can bring a full PA and sound engineer, quoted separately.</p></div></div>
+    </div>
+    <div>
+      <h3><button class="faq-btn flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-semibold" aria-expanded="false"><span>Where do you travel within the Klang Valley?</span><span class="ico text-xl text-volt transition-transform">+</span></button></h3>
+      <div class="acc" data-open="false"><div><p class="px-6 pb-5 text-mist">Kuala Lumpur, Petaling Jaya, Shah Alam, Subang, Cyberjaya and Putrajaya are covered with no travel fee. Locations beyond 40km, including Genting and Melaka, carry a transport and accommodation surcharge in your quote.</p></div></div>
+    </div>
+    <div>
+      <h3><button class="faq-btn flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-semibold" aria-expanded="false"><span>Can guests make song requests?</span><span class="ico text-xl text-volt transition-transform">+</span></button></h3>
+      <div class="acc" data-open="false"><div><p class="px-6 pb-5 text-mist">Yes. Send a must-play and do-not-play list ahead of time and I’ll weave favourites into the flow. On the night, requests are welcome when they fit the energy of the room, but I keep the set within house and electronic styles.</p></div></div>
+    </div>
+    <div>
+      <h3><button class="faq-btn flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-semibold" aria-expanded="false"><span>What is your overtime policy?</span><span class="ico text-xl text-volt transition-transform">+</span></button></h3>
+      <div class="acc" data-open="false"><div><p class="px-6 pb-5 text-mist">Extra time is charged by the hour, at a rate agreed in your quote, and is subject to venue licensing and my availability. Tell me beforehand if you expect to run late, and I’ll include it in your quote.</p></div></div>
+    </div>
+    <div>
+      <h3><button class="faq-btn flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-semibold" aria-expanded="false"><span>What happens if I need to reschedule?</span><span class="ico text-xl text-volt transition-transform">+</span></button></h3>
+      <div class="acc" data-open="false"><div><p class="px-6 pb-5 text-mist">You can move your date once at no cost with 14 days’ notice, subject to availability. Deposits are non-refundable for cancellations but can be applied to a new date within six months.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="scroll-mt-20 bg-gradient-to-b from-navy/60 to-ink py-24">
+  <div class="mx-auto grid max-w-6xl gap-12 px-5 lg:grid-cols-5">
+    <div class="lg:col-span-2">
+      <h2 class="font-display text-4xl font-bold tracking-tight md:text-5xl">Tell me about your night</h2>
+      <p class="mt-4 text-mist">Fill in the details and I’ll get back to you within 24 hours with availability and a tailored quote.</p>
+      <ul class="mt-8 space-y-3 text-mist">
+        <li><a class="hover:text-volt" href="mailto:djarta92@gmail.com">djarta92@gmail.com</a></li>
+        <li><a class="hover:text-volt" href="https://wa.me/60146281180">WhatsApp +60 14-628 1180</a></li>
+      </ul>
+    </div>
+    <form id="bookForm" novalidate class="grid gap-5 rounded-2xl border border-white/10 bg-coal p-6 sm:grid-cols-2 sm:p-8 lg:col-span-3">
+      <div>
+        <label for="name" class="mb-2 block text-sm font-medium">Full name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required minlength="2" class="field" placeholder="Aisha Rahman">
+        <p class="err">Enter your name (at least 2 characters).</p>
+      </div>
+      <div>
+        <label for="event" class="mb-2 block text-sm font-medium">Event type</label>
+        <select id="event" name="event" required class="field">
+          <option value="">Select one</option>
+          <option>Private party</option><option>Wedding or reception</option><option>Corporate event</option><option>Bar, lounge or club night</option><option>Festival or launch</option><option>Other</option>
+        </select>
+        <p class="err">Choose an event type.</p>
+      </div>
+      <div>
+        <label for="date" class="mb-2 block text-sm font-medium">Event date</label>
+        <input id="date" name="date" type="date" required class="field">
+        <p class="err">Pick a date that is today or later.</p>
+      </div>
+      <div>
+        <label for="budget" class="mb-2 block text-sm font-medium">Budget</label>
+        <select id="budget" name="budget" required class="field">
+          <option value="">Select an option</option>
+          <option>Under RM500</option><option>RM500 – RM1,500</option><option>RM1,500 and above</option><option>Not sure yet, let’s discuss</option>
+        </select>
+        <p class="err">Choose a budget option.</p>
+      </div>
+      <div class="sm:col-span-2">
+        <label for="venue" class="mb-2 block text-sm font-medium">Venue location</label>
+        <input id="venue" name="venue" type="text" required minlength="3" class="field" placeholder="Venue name and area, e.g. Sky Bar, Bukit Bintang">
+        <p class="err">Enter the venue and area.</p>
+      </div>
+      <div class="sm:col-span-2">
+        <label for="notes" class="mb-2 block text-sm font-medium">Anything else? <span class="text-mist">(optional)</span></label>
+        <textarea id="notes" name="notes" rows="3" class="field" placeholder="Guest count, music taste, special moments"></textarea>
+      </div>
+      <div class="sm:col-span-2">
+        <button type="submit" class="w-full rounded-full bg-volt py-3.5 font-semibold text-ink transition hover:bg-white">Send booking inquiry</button>
+        <p id="formMsg" role="status" class="mt-4 hidden rounded-xl border border-[#2fd6a0]/40 bg-[#2fd6a0]/10 p-4 text-sm text-[#7ef0cc]">Inquiry sent. I’ll reply within 24 hours with availability and a quote.</p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-white/10 bg-ink">
+  <div class="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-12 md:flex-row md:items-center md:justify-between">
+    <div>
+      <p class="font-display text-xl font-extrabold">DJ Arta<span class="text-volt">.</span></p>
+      <p class="mt-2 text-sm text-mist">djarta92@gmail.com · +60 14-628 1180 · Kuala Lumpur, Malaysia</p>
+    </div>
+    <ul class="flex gap-5 text-sm text-mist">
+      <li><a class="hover:text-volt" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a class="hover:text-volt" href="https://soundcloud.com/" target="_blank" rel="noopener">SoundCloud</a></li>
+      <li><a class="hover:text-volt" href="https://www.mixcloud.com/" target="_blank" rel="noopener">Mixcloud</a></li>
+      <li><a class="hover:text-volt" href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+    </ul>
+  </div>
+  <p class="border-t border-white/10 py-5 text-center text-xs text-mist">© <span id="yr">2026</span> DJ Arta. All rights reserved.</p>
+</footer>
+
+<script>
+(function(){
+  // Equalizer bars
+  var eq=document.getElementById('eq');
+  for(var i=0;i<64;i++){var b=document.createElement('span');b.className='bar flex-1 rounded-t-sm';b.style.height=(40+Math.random()*60)+'%';b.style.animationDuration=(0.9+Math.random()*1.4)+'s';b.style.animationDelay=(-Math.random()*2)+'s';eq.appendChild(b);}
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  // Mobile menu
+  var mb=document.getElementById('menuBtn'),mm=document.getElementById('mobileMenu');
+  mb.addEventListener('click',function(){var o=mm.classList.toggle('hidden')===false;mb.setAttribute('aria-expanded',o);});
+
+  // Smooth scroll with nav offset
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var id=a.getAttribute('href');if(id.length<2)return;
+      var t=document.querySelector(id);if(!t)return;
+      e.preventDefault();
+      var y=t.getBoundingClientRect().top+window.scrollY-64;
+      window.scrollTo({top:y,behavior:'smooth'});
+      mm.classList.add('hidden');mb.setAttribute('aria-expanded','false');
+      history.replaceState(null,'',id);
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var panel=btn.parentElement.nextElementSibling;
+      var open=panel.getAttribute('data-open')==='true';
+      document.querySelectorAll('.faq-btn').forEach(function(o){
+        o.setAttribute('aria-expanded','false');o.parentElement.nextElementSibling.setAttribute('data-open','false');o.querySelector('.ico').style.transform='';
+      });
+      if(!open){panel.setAttribute('data-open','true');btn.setAttribute('aria-expanded','true');btn.querySelector('.ico').style.transform='rotate(45deg)';}
+    });
+  });
+
+  // Audio player
+  var tracks=[
+    {t:'Example groove house set',m:'Groove house · 17 min',d:'17:44',src:'assets/audio/example-groove-house-set.mp4'},
+    {t:'Example progressive house set',m:'Progressive house · 6 min',d:'6:07',src:'assets/audio/example-progressive-house-set.mp4'}
+  ];
+  var cur=0,dragging=false;
+  var aud=document.getElementById('aud'),seek=document.getElementById('seek'),playBtn=document.getElementById('playBtn');
+  var nowTitle=document.getElementById('nowTitle'),nowMeta=document.getElementById('nowMeta'),list=document.getElementById('tracklist');
+  function fmt(s){s=Math.floor(s||0);return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2);}
+  function setIcon(p){
+    document.getElementById('icoPlay').classList.toggle('hidden',p);
+    document.getElementById('icoPause').classList.toggle('hidden',!p);
+    playBtn.setAttribute('aria-label',p?'Pause':'Play');
+  }
+  function renderList(){
+    list.innerHTML='';
+    tracks.forEach(function(tr,i){
+      var li=document.createElement('li'),b=document.createElement('button');
+      b.type='button';
+      b.className='track flex w-full items-center justify-between gap-3 rounded-xl border border-transparent px-4 py-3 text-left transition hover:bg-coal2'+(i===cur?' active':'');
+      var left=document.createElement('span'),a=document.createElement('span'),c=document.createElement('span'),r=document.createElement('span');
+      a.className='block font-semibold';a.textContent=tr.t;
+      c.className='block text-xs text-mist';c.textContent=tr.m;
+      r.className='text-xs text-mist';r.textContent=tr.d;
+      left.appendChild(a);left.appendChild(c);b.appendChild(left);b.appendChild(r);
+      b.addEventListener('click',function(){
+        if(i===cur){togglePlay();}else{select(i,true);}
+      });
+      li.appendChild(b);list.appendChild(li);
+    });
+  }
+  function select(i,play){
+    cur=i;
+    aud.src=tracks[i].src;
+    nowTitle.textContent=tracks[i].t;nowMeta.textContent=tracks[i].m;
+    document.getElementById('tDur').textContent=tracks[i].d;
+    document.getElementById('tCur').textContent='0:00';seek.value=0;
+    setIcon(false);renderList();
+    if(play)start();
+  }
+  function start(){aud.play().catch(function(){nowMeta.textContent='Playback was blocked. Press play again.';});}
+  function togglePlay(){if(aud.paused)start();else aud.pause();}
+  function sync(){
+    var d=aud.duration;
+    if(!dragging&&isFinite(d)&&d>0)seek.value=(aud.currentTime/d)*100;
+    document.getElementById('tCur').textContent=fmt(aud.currentTime);
+  }
+  aud.addEventListener('timeupdate',sync);
+  aud.addEventListener('loadedmetadata',function(){document.getElementById('tDur').textContent=fmt(aud.duration);});
+  aud.addEventListener('play',function(){setIcon(true);});
+  aud.addEventListener('pause',function(){setIcon(false);});
+  aud.addEventListener('ended',function(){
+    if(cur<tracks.length-1){select(cur+1,true);}
+    else{setIcon(false);seek.value=0;document.getElementById('tCur').textContent='0:00';}
+  });
+  aud.addEventListener('error',function(){nowMeta.textContent='The audio could not load. Refresh the page to try again.';});
+  playBtn.addEventListener('click',togglePlay);
+  seek.addEventListener('input',function(){dragging=true;var d=aud.duration;if(isFinite(d))aud.currentTime=(seek.value/100)*d;});
+  seek.addEventListener('change',function(){dragging=false;});
+  renderList();
+
+  // Package buttons preselect event type hint
+  document.querySelectorAll('.pkg').forEach(function(a){
+    a.addEventListener('click',function(){
+      var n=document.getElementById('notes');
+      n.value='Interested in the '+a.dataset.pkg+' package.';
+    });
+  });
+
+  // Photo lightbox
+  var lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg');
+  document.querySelectorAll('.gal').forEach(function(b){
+    b.addEventListener('click',function(){var im=b.querySelector('img');lbImg.src=im.src;lbImg.alt=im.alt;lb.showModal();});
+  });
+  lb.addEventListener('click',function(e){if(e.target===lb)lb.close();});
+
+  // Form validation
+  var form=document.getElementById('bookForm'),dt=document.getElementById('date');
+  var today=new Date();today.setMinutes(today.getMinutes()-today.getTimezoneOffset());
+  dt.min=today.toISOString().slice(0,10);
+  var req=['name','event','date','venue','budget'];
+  function check(el){
+    var ok=el.value.trim()!==''&&(!el.minLength||el.minLength<1||el.value.trim().length>=el.minLength);
+    if(el.type==='date'&&ok)ok=el.value>=dt.min;
+    el.classList.toggle('invalid',!ok);el.classList.toggle('valid',ok);return ok;
+  }
+  req.forEach(function(id){
+    var el=document.getElementById(id);
+    el.addEventListener('blur',function(){check(el);});
+    el.addEventListener('input',function(){if(el.classList.contains('invalid'))check(el);});
+    el.addEventListener('change',function(){check(el);});
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var all=req.map(function(id){return check(document.getElementById(id));}).every(Boolean);
+    var msg=document.getElementById('formMsg');
+    if(!all){var f=form.querySelector('.invalid');if(f)f.focus();msg.classList.add('hidden');return;}
+    // Connect to your backend, Formspree or email service here.
+    msg.classList.remove('hidden');form.reset();
+    req.forEach(function(id){document.getElementById(id).classList.remove('valid');});
+  });
+})();
+</script>
+</body>
+</html>
